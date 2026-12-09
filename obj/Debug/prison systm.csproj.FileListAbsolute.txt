@@ -1,0 +1,34 @@
+C:\Users\homos\Desktop\prison systm\bin\Debug\prison systm.exe.config
+C:\Users\homos\Desktop\prison systm\bin\Debug\prison systm.exe
+C:\Users\homos\Desktop\prison systm\bin\Debug\prison systm.pdb
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison systm.csproj.AssemblyReference.cache
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison_systm.MainForm.resources
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison_systm.Properties.Resources.resources
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison systm.csproj.GenerateResource.cache
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison systm.csproj.CoreCompileInputs.cache
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison systm.exe
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison systm.pdb
+C:\Users\homos\Desktop\prison systm\obj\Debug\prison_systm.AddPrisonerForm.resources
+E:\prison systm\bin\Debug\prison systm.exe.config
+E:\prison systm\bin\Debug\prison systm.exe
+E:\prison systm\bin\Debug\prison systm.pdb
+E:\prison systm\obj\Debug\prison systm.csproj.AssemblyReference.cache
+E:\prison systm\obj\Debug\prison_systm.MainForm.resources
+E:\prison systm\obj\Debug\prison_systm.AddPrisonerForm.resources
+E:\prison systm\obj\Debug\prison_systm.Properties.Resources.resources
+E:\prison systm\obj\Debug\prison systm.csproj.GenerateResource.cache
+E:\prison systm\obj\Debug\prison systm.csproj.CoreCompileInputs.cache
+E:\prison systm\obj\Debug\prison systm.exe
+E:\prison systm\obj\Debug\prison systm.pdb
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\bin\Debug\prison systm.exe.config
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\bin\Debug\prison systm.exe
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\bin\Debug\prison systm.pdb
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.csproj.AssemblyReference.cache
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison_systm.MainForm.resources
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison_systm.AddPrisonerForm.resources
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison_systm.Properties.Resources.resources
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.csproj.GenerateResource.cache
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.csproj.CoreCompileInputs.cache
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.exe
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.pdb
+C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison_systm.ViewPrisonersForm.resources
