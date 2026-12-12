@@ -32,3 +32,19 @@ C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.csproj.C
 C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.exe
 C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison systm.pdb
 C:\Users\LemoStore\OneDrive\Desktop\prison systm\obj\Debug\prison_systm.ViewPrisonersForm.resources
+C:\Users\yassa shenouda\Source\Repos\prison_system\bin\Debug\db.mdf
+C:\Users\yassa shenouda\Source\Repos\prison_system\bin\Debug\db_log.ldf
+C:\Users\yassa shenouda\Source\Repos\prison_system\bin\Debug\prison systm.exe.config
+C:\Users\yassa shenouda\Source\Repos\prison_system\bin\Debug\prison systm.exe
+C:\Users\yassa shenouda\Source\Repos\prison_system\bin\Debug\prison systm.pdb
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.csproj.AssemblyReference.cache
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison_systm.MainForm.resources
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison_systm.AddPrisonerForm.resources
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison_systm.Properties.Resources.resources
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison_systm.ViewPrisonersForm.resources
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.csproj.GenerateResource.cache
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.csproj.CoreCompileInputs.cache
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.exe
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.pdb
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison systm.exe.config
+C:\Users\yassa shenouda\Source\Repos\prison_system\obj\Debug\prison_systm.LoginForm.resources

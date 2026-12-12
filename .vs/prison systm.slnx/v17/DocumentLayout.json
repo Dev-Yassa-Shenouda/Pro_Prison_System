@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\viewprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:viewprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\addprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:addprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\viewprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:viewprisonersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|c:\\users\\yassa shenouda\\source\\repos\\prison_system\\viewprisonersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78BF83B0-3479-4E2D-A827-B718A4FE9BAD}|prison systm.csproj|solutionrelative:viewprisonersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddPrisonersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\AddPrisonersForm.cs",
+              "RelativeDocumentMoniker": "AddPrisonersForm.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\AddPrisonersForm.cs [Design]",
+              "RelativeToolTip": "AddPrisonersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T10:09:34.628Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\Dashboard.cs",
+              "RelativeToolTip": "Dashboard.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:58:12.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:58:10.34Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewPrisonersForm.cs",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\ViewPrisonersForm.cs",
+              "RelativeDocumentMoniker": "ViewPrisonersForm.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\ViewPrisonersForm.cs",
+              "RelativeToolTip": "ViewPrisonersForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAUwFMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:44:15.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewPrisonersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\ViewPrisonersForm.cs",
+              "RelativeDocumentMoniker": "ViewPrisonersForm.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\source\\repos\\prison_system\\ViewPrisonersForm.cs [Design]",
+              "RelativeToolTip": "ViewPrisonersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:44:14.119Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewPrisonersForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\yassa shenouda\\Source\\Repos\\prison_system\\ViewPrisonersForm.Designer.cs",
+              "RelativeDocumentMoniker": "ViewPrisonersForm.Designer.cs",
+              "ToolTip": "C:\\Users\\yassa shenouda\\Source\\Repos\\prison_system\\ViewPrisonersForm.Designer.cs",
+              "RelativeToolTip": "ViewPrisonersForm.Designer.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAhwH0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:44:45.94Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
