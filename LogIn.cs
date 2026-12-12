@@ -28,7 +28,7 @@ namespace prison_systm
 
                 this.Hide();
                 MainForm mainForm = new MainForm();
-                mainForm.FormClosed += (s, args) => this.Close();
+                mainForm.FormClosed += MainForm_FormClosed;
                 mainForm.Show();
             }
             else
@@ -43,6 +43,10 @@ namespace prison_systm
                 txtPassword.Clear();
                 txtPassword.Focus();
             }
+        }
+        private void MainForm_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            this.Close();
         }
     }
 }
