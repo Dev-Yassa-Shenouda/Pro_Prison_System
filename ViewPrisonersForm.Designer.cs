@@ -63,7 +63,7 @@
             // 
             // btnDelete
             // 
-            this.btnDelete.BackColor = System.Drawing.Color.RoyalBlue;
+            this.btnDelete.BackColor = System.Drawing.Color.Crimson;
             this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDelete.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
             this.btnDelete.ForeColor = System.Drawing.Color.White;
@@ -91,7 +91,7 @@
             // 
             // Release
             // 
-            this.Release.BackColor = System.Drawing.Color.RoyalBlue;
+            this.Release.BackColor = System.Drawing.Color.LimeGreen;
             this.Release.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.Release.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
             this.Release.ForeColor = System.Drawing.Color.White;
@@ -113,7 +113,7 @@
             // 
             // btnSearch
             // 
-            this.btnSearch.BackColor = System.Drawing.Color.RoyalBlue;
+            this.btnSearch.BackColor = System.Drawing.Color.DimGray;
             this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSearch.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.btnSearch.ForeColor = System.Drawing.Color.White;
